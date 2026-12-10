@@ -25,6 +25,35 @@ Self-hosted identity checks for AI agents via MCP and REST.
 
 # FaceOnLive Face Liveness Detection SDK for Windows — Passive Anti-Spoofing, On-Premise REST API
 
+<!-- faceonlive-overview:start -->
+<p align="center">
+<img src="https://img.shields.io/badge/platform-Windows-7A5BC4?style=flat-square&logo=windows&logoColor=white" alt="badge">
+<img src="https://img.shields.io/badge/runs-100%25_offline-2A1E3D?style=flat-square" alt="badge">
+<img src="https://img.shields.io/badge/liveness-passive-C0541A?style=flat-square" alt="badge">
+<img src="https://img.shields.io/badge/by-FaceOnLive-EC8A3A?style=flat-square" alt="badge">
+</p>
+
+On-premise **face liveness detection (face anti-spoofing) server for Windows**. Send one image and get a Real / Spoof verdict with a score. It detects printed photos, screen replays and masks, and runs fully offline.
+
+| | |
+| --- | --- |
+| **Platform** | Windows |
+| **Integration** | REST API · Python |
+| **Deployment** | On-premise server — your hardware, your network |
+| **Website** | [faceonlive.com](https://faceonlive.com) · [solutions.faceonlive.si](https://solutions.faceonlive.si) |
+
+### Highlights
+
+- **Passive liveness detection** — a single RGB image, no user interaction
+- **Presentation-attack detection** — printed photo, screen replay and mask spoofs
+- **Private by design** — offline, no cloud calls; images stay on your server
+- **Production licensing** — license keys bound to your machine code
+
+### Use cases
+
+eKYC and customer onboarding · access control and face attendance · visitor and workforce check-in · fraud prevention · presentation-attack detection.
+<!-- faceonlive-overview:end -->
+
 ## Features
 
 | Feature | API |
@@ -63,10 +92,10 @@ You do **not** need a license to start the API. Product endpoints unlock after y
 | OS | Windows 10 x64 | Windows 11 x64 |
 | Python | 3.10+ | 3.12 |
 
-Download the runtime archive from the Releases page and extract it **directly** into `lib\cpu\`. Expected layout:
+Download the runtime archive from the [Releases page](https://github.com/FaceOnLive/Face-Liveness-Detection-SDK-Windows/releases) and extract it **directly** into `lib\cpu\`. Expected layout:
 
 ```text
-Face-LivenessDetection-Windows/
+Face-Liveness-Detection-SDK-Windows/
 └── lib/
     └── cpu/
         ├── LiveEngine.dll
